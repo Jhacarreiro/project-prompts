@@ -1,0 +1,14 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "project-prompts",
+  "version": "1.2.0",
+  "displayName": "Project Prompts",
+  "description": "Nine workflows for product design, competitive research, project reviews, task completion, and delivery.",
+  "author": {
+    "name": "João Carreiro"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Show me the available skills so I can choose one."
+  ]
+}
